@@ -1,0 +1,95 @@
+post_id,title,category,score,num_comments,author,collected_at
+47687273,Git commands I run before reading any code,technology,1253,280,grepsedawk,2026-04-08 23:59:11
+47689174,MegaTrain: Full Precision Training of 100B+ Parameter LLMs on a Single GPU,technology,182,40,chrsw,2026-04-08 23:59:11
+47689237,US cities are axing Flock Safety surveillance technology,technology,442,250,giuliomagnifico,2026-04-08 23:59:11
+47685945,We moved Railway's frontend off Next.js. Builds went from 10+ mins to under 2,technology,105,88,bundie,2026-04-08 23:59:11
+47692661,Show HN: TUI-use: Let AI agents control interactive terminal programs,technology,9,11,dreamsome,2026-04-08 23:59:11
+47656518,Your File System Is Already A Graph Database,technology,132,62,alxndr,2026-04-08 23:59:11
+47690950,Show HN: BAREmail ʕ·ᴥ·ʔ – minimalist Gmail client for bad WiFi,technology,35,25,Virgo_matt,2026-04-08 23:59:11
+47679121,Project Glasswing: Securing critical software for the AI era,technology,1460,778,Ryan5453,2026-04-08 23:59:11
+47690415,Show HN: We fingerprinted 178 AI models' writing styles and similarity clusters,technology,64,20,nuancedev,2026-04-08 23:59:11
+47689550,"LLM plays an 8-bit Commander X16 game using structured ""smart senses""",technology,11,0,russellharper,2026-04-08 23:59:11
+47624572,A database of analog cameras that can be 3D printed,technology,150,22,thomasjb,2026-04-08 23:59:11
+47687755,Struggle Against the Gods,technology,49,6,marcofloriano,2026-04-08 23:59:11
+47672295,Every GPU That Mattered,technology,324,201,jonbaer,2026-04-08 23:59:11
+47664836,AI helps add 10k more photos to OldNYC,technology,139,46,evakhoury,2026-04-08 23:59:11
+47675625,Cloudflare targets 2029 for full post-quantum security,technology,375,112,ilreb,2026-04-08 23:59:11
+47677241,Taste in the age of AI and LLMs,technology,262,201,speckx,2026-04-08 23:59:11
+47675013,Dropping Cloudflare for Bunny.net,technology,405,202,shintoist,2026-04-08 23:59:11
+47672318,Blackholing My Email,technology,175,35,semyonsh,2026-04-08 23:59:11
+47673005,We found an undocumented bug in the Apollo 11 guidance computer code,technology,422,197,henrygarner,2026-04-08 23:59:11
+47688582,Show HN: Voxcode: local speech to text and ripgrep = transcript and code context,technology,6,2,jensneuse,2026-04-08 23:59:11
+47680532,"Cells for NetBSD: kernel-enforced, jail-like isolation",technology,53,12,akagusu,2026-04-08 23:59:11
+47684506,LLM scraper bots are overloading acme.com's HTTPS server,technology,63,60,mjyut,2026-04-08 23:59:11
+47680023,Tailslayer: Library for reducing tail latency in RAM reads,technology,66,19,hasheddan,2026-04-08 23:59:11
+47691860,Supply chain nightmare: How Rust will be attacked and how to mitigate attacks,technology,8,0,randomint64,2026-04-08 23:59:11
+47688712,Ask HN: Should AI credits be refunded on mistakes?,technology,9,10,ed_elliott_asc,2026-04-08 23:59:11
+47692043,Muse Spark: Scaling Towards Personal Superintelligence,worldnews,91,35,chabons,2026-04-08 23:59:13
+47677853,GLM-5.1: Towards Long-Horizon Tasks,worldnews,599,245,zixuanlimit,2026-04-08 23:59:13
+47692291,"Digital Hopes, Real Power: How the Arab Spring Fueled a Global Surveillance Boom",worldnews,9,0,hn_acker,2026-04-08 23:59:13
+47680124,IPv6 is the only way forward,worldnews,90,274,quaintdev,2026-04-08 23:59:13
+47676557,Moving fast in hardware: lessons from lab to $100M ARR,worldnews,110,26,rryan,2026-04-08 23:59:13
+47690049,Amazon rewards loyal Kindle devotees by closing the book on old e-readers,worldnews,26,13,beardyw,2026-04-08 23:59:13
+47670981,"Three hundred synths, 3 hardware projects, and one app",worldnews,120,18,ductionist,2026-04-08 23:59:13
+47683613,ICE acknowledges it is using powerful spyware,worldnews,64,8,dnemmers,2026-04-08 23:59:13
+47629021,Global Physics Photowalk: 2025 winners revealed,worldnews,26,1,ibobev,2026-04-08 23:59:13
+47660954,German police name alleged leaders of GandCrab and REvil ransomware groups,worldnews,322,158,Bender,2026-04-08 23:59:13
+47662945,Show HN: GovAuctions lets you browse government auctions at once,worldnews,314,89,player_piano,2026-04-08 23:59:13
+47677952,The Blueprint of a North Korean Attack on Open-Source,worldnews,29,11,brene,2026-04-08 23:59:13
+47647788,The threat is comfortable drift toward not understanding what you're doing,worldnews,974,618,zaikunzhang,2026-04-08 23:59:13
+47686058,Inside a huge compound where 10k workers scammed people globally,worldnews,8,0,ece,2026-04-08 23:59:13
+47680611,"Iranian hackers launching disruptive attacks at U.S. energy, water targets [pdf]",worldnews,32,6,lschueller,2026-04-08 23:59:13
+47675835,Wireless Festival cancelled after government stops Kanye West entering UK,worldnews,13,1,manarth,2026-04-08 23:59:13
+47681094,"Al-Khwarizmi (""Algorithm"")",worldnews,8,1,profsummergig,2026-04-08 23:59:13
+47645817,How Pope Leo is pushing back on divine justification of war,worldnews,77,42,1659447091,2026-04-08 23:59:13
+47669649,Global Fuel Shortage Pushes Governments Toward Demand Controls,worldnews,15,14,toomuchtodo,2026-04-08 23:59:13
+47653036,Satellite firm Planet Labs to indefinitely withold Iran war imagery,worldnews,42,12,anigbrowl,2026-04-08 23:59:13
+47673182,Health benefits of Paris climate goals could save lives by 2040,worldnews,7,0,lentoutcry,2026-04-08 23:59:13
+47685951,How Trump Took the U.S. to War with Iran,worldnews,8,1,u1hcw9nx,2026-04-08 23:59:13
+47689165,"Show HN: I pipe free sports streams into Jellyfin – no ads, just HLS",sports,67,19,pruz,2026-04-08 23:59:15
+47654629,The Harvard Library Passport,sports,38,13,fi-le,2026-04-08 23:59:15
+47653642,Binary obfuscation used in AAA Games,sports,128,81,noztol,2026-04-08 23:59:15
+47691869,Façade (2005 Video Game),sports,5,0,jjmarr,2026-04-08 23:59:15
+47672778,Breaking the console: a brief history of video game security,sports,93,26,sprado,2026-04-08 23:59:15
+47664186,"Battle for Wesnoth: open-source, turn-based strategy game",sports,537,162,akyuu,2026-04-08 23:59:15
+47656501,The 1987 game “The Last Ninja” was 40 kilobytes,sports,305,190,keepamovin,2026-04-08 23:59:15
+47685704,How the Vision Pro Rollout Inflamed Tensions at Apple,sports,15,4,f_allwein,2026-04-08 23:59:15
+47637377,LÖVE: 2D Game Framework for Lua,sports,414,215,cl3misch,2026-04-08 23:59:15
+47681453,"Sports bets on prediction markets ruled to be ""swaps,"" exempt from state laws",sports,19,6,nradov,2026-04-08 23:59:15
+47639727,"When legal sports betting surges, so do Americans' financial problems",sports,221,146,pseudolus,2026-04-08 23:59:15
+47667008,Show HN: I built a site that turns your Steam gaming hours into a RL skill tree,sports,8,7,naorz,2026-04-08 23:59:15
+47633676,"Extra usage credit for Pro, Max, and Team plans",sports,64,62,angst,2026-04-08 23:59:15
+47644726,"Power-washing, pool-cleaning and mowing – playing games about mundane jobs",sports,24,4,andsoitis,2026-04-08 23:59:15
+47641615,Sopwith – 1984 Game (2000),sports,99,42,elvis70,2026-04-08 23:59:15
+47691409,Reproducibility and robustness of economics and political science research,science,5,0,lamename,2026-04-08 23:59:17
+47627217,Running out of disk space in production,science,215,119,romes,2026-04-08 23:59:17
+47665207,SOM: A minimal Smalltalk for teaching of and research on Virtual Machines,science,55,0,tosh,2026-04-08 23:59:17
+47650502,Computational Physics (2nd Edition) (2025),science,184,22,teleforce,2026-04-08 23:59:17
+47656303,Case study: recovery of a corrupted 12 TB multi-device pool,science,116,65,salt4034,2026-04-08 23:59:17
+47648404,My Google Workspace account suspension,science,369,218,zenincognito,2026-04-08 23:59:17
+47629485,A case study in testing with 100+ Claude agents in parallel,science,66,54,thejash,2026-04-08 23:59:17
+47690797,Show HN: Go-Bt: Minimalist Behavior Trees for Go,entertainment,31,3,rvitorper,2026-04-08 23:59:19
+47676561,Teardown of unreleased LG Rollable shows why rollable phones aren't a thing,entertainment,36,14,DamnInteresting,2026-04-08 23:59:19
+47691174,Show HN: Explore the Silk Roads through an interactive map,entertainment,30,3,intofarlands,2026-04-08 23:59:19
+47661038,Show HN: I built a navigation app that displays weather along the route,entertainment,14,9,vkatluri,2026-04-08 23:59:19
+47657204,Show HN: We built a camera only robot vacuum for less than 300$ (Well almost),entertainment,90,39,indraneelpatil,2026-04-08 23:59:19
+47681112,Show HN: An interactive map of Tolkien's Middle-earth,entertainment,269,57,frasermarlow,2026-04-08 23:59:19
+47680309,Show HN: Gemma 4 Multimodal Fine-Tuner for Apple Silicon,entertainment,215,27,MediaSquirrel,2026-04-08 23:59:19
+47673360,Show HN: Brutalist Concrete Laptop Stand (2024),entertainment,769,232,sam-bee,2026-04-08 23:59:19
+47674027,Show HN: A cartographer's attempt to realistically map Tolkien's world,entertainment,160,31,intofarlands,2026-04-08 23:59:19
+47673880,Show HN: Pion/handoff – Move WebRTC out of browser and into Go,entertainment,97,17,Sean-Der,2026-04-08 23:59:19
+47666024,Show HN: Ghost Pepper – Local hold-to-talk speech-to-text for macOS,entertainment,461,195,MattHart88,2026-04-08 23:59:19
+47673394,"Show HN: Stop paying for Dropbox/Google Drive, use your own S3 bucket instead",entertainment,244,198,Zm44,2026-04-08 23:59:19
+47636579,Show HN: Anos – a hand-written ~100KiB microkernel for x86-64 and RISC-V,entertainment,112,31,noone_youknow,2026-04-08 23:59:19
+47676044,Show HN: Finalrun – Spec-driven testing using English and vision for mobile apps,entertainment,26,12,ashish004,2026-04-08 23:59:19
+47637828,Show HN: Tusk for macOS and Gnome,entertainment,119,46,factorialboy,2026-04-08 23:59:19
+47665685,Show HN: TTF-DOOM – A raycaster running inside TrueType font hinting,entertainment,65,12,4RH1T3CT0R,2026-04-08 23:59:19
+47682098,Ex-Meta worker investigated for downloading 30k private Facebook photos,entertainment,92,39,1659447091,2026-04-08 23:59:19
+47660853,Book review: There Is No Antimemetics Division,entertainment,278,225,ibobev,2026-04-08 23:59:19
+47655392,Show HN: I made a YouTube search form with advanced filters,entertainment,319,201,nevernothing,2026-04-08 23:59:19
+47655268,"Show HN: Modo – I built an open-source alternative to Kiro, Cursor, and Windsurf",entertainment,100,28,mohshomis,2026-04-08 23:59:19
+47674662,Show HN: A social feed with no algo where communities decide what gets seen,entertainment,9,5,smnkgv,2026-04-08 23:59:19
+47662429,Show HN: Weird Clocks,entertainment,50,16,vunderba,2026-04-08 23:59:19
+47638498,Show HN: AdaShape-3D modeler for intuitive 3D printing parts / Windows 11,entertainment,32,31,fsloth,2026-04-08 23:59:19
+47642601,Show HN: M. C. Escher spiral in WebGL inspired by 3Blue1Brown,entertainment,175,32,laszlokorte,2026-04-08 23:59:19
+47652322,Music for Programming,entertainment,349,173,merusame,2026-04-08 23:59:19
